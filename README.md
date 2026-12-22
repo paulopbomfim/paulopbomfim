@@ -1,4 +1,4 @@
-<img src="assets/capa.svg" width="100%" alt="Paulo Bomfim, desenvolvedor de software. Ao lado, o nome escrito em binário: quadrado é um, ponto é zero.">
+<img src="assets/topo.svg" width="100%" alt="Paulo Bomfim, desenvolvedor de software">
 
 Olá! Sou o Paulo. Crio sites, servidores e aplicativos, principalmente com C#/.NET e Angular.
 
