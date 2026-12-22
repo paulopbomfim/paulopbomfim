@@ -1,7 +1,5 @@
 <img src="assets/topo.svg" width="100%" alt="Paulo Bomfim, desenvolvedor de software">
 
-Olá! Sou o Paulo. Crio sites, servidores e aplicativos, principalmente com C#/.NET e Angular.
-
 ## Projetos em destaque
 
 <img src="assets/norte.svg" width="100%" alt="Norte: finanças pessoais, com ou sem internet">
